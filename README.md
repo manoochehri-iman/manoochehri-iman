@@ -10,9 +10,8 @@
 
 <p>
   <sub>
-    Technology enthusiast with a passion for software development, networking, and cybersecurity.<br>
-    Interests span security research, ethical hacking, vulnerability assessment,<br>
-    offensive and defensive security, and system hardening.
+    Python developer learning cybersecurity, networking, and Linux administration<br>
+    by building small tools and documenting the process.
   </sub>
 </p>
 
