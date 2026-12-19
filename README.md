@@ -1,54 +1,135 @@
-![Banner](https://github.com/user-attachments/assets/2ab69bbf-4f13-4bbe-a620-4c2a27cf2d3d)
+<div align="center">
 
-# Hi, I'm Iman 👋
+<img src="https://github.com/user-attachments/assets/2ab69bbf-4f13-4bbe-a620-4c2a27cf2d3d" width="100%" alt="Banner">
 
-### Cybersecurity | Networking | Python | Linux
+<br>
 
-[![Network+](https://img.shields.io/badge/Network%2B-Completed-1e3a8a?style=for-the-badge&logo=cisco&logoColor=white)](https://www.comptia.org)
-[![Python](https://img.shields.io/badge/Python-Advanced-1e40af?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org)
-[![Linux](https://img.shields.io/badge/Linux-Learning-1d4ed8?style=for-the-badge&logo=linux&logoColor=white)](https://www.linux.org)
-[![Cybersecurity](https://img.shields.io/badge/Cybersecurity-Focus-2563eb?style=for-the-badge&logo=shield&logoColor=white)](#)
-[![GitHub](https://img.shields.io/badge/GitHub-Active-3b82f6?style=for-the-badge&logo=github&logoColor=white)](https://github.com/manoochehri-iman)
-[![Git](https://img.shields.io/badge/Git-Version%20Control-60a5fa?style=for-the-badge&logo=git&logoColor=white)](https://git-scm.com)
-[![Algorithm](https://img.shields.io/badge/Algorithm-Completed-93c5fd?style=for-the-badge&logo=code&logoColor=black)](#)
+<h1>IMAN MANOOCHEHRI</h1>
 
-I'm a technology enthusiast focused on building practical skills in software development, networking, and cybersecurity.
+<img src="https://readme-typing-svg.demolab.com?font=Segoe+UI&weight=500&size=20&duration=3500&pause=1200&color=38BDF8&center=true&vCenter=true&width=760&lines=Cybersecurity+%7C+Networking+%7C+Python+%7C+Linux;Offensive+%26+Defensive+Security;Vulnerability+Assessment+%7C+System+Hardening" alt="Technical identity">
 
-My interests include security research, ethical hacking, vulnerability assessment, offensive and defensive security, and system hardening.
+<p>
+  <sub>
+    Technology enthusiast with a passion for software development, networking, and cybersecurity.<br>
+    Interests span security research, ethical hacking, vulnerability assessment,<br>
+    offensive and defensive security, and system hardening.
+  </sub>
+</p>
 
-## Technical Interests
+<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:050912,50:38bdf8,100:050912" width="100%" alt="">
 
-- Cybersecurity & Security Research
-- Ethical Hacking & Vulnerability Assessment
-- Offensive & Defensive Security
-- Networking & Network Administration
-- Linux & System Administration
-- Python Development & Automation
+<h3>TECHNICAL SKILLS</h3>
 
-## Technologies & Tools
+<img src="https://skillicons.dev/icons?i=python,linux,windows,git,github,vscode,githubactions&theme=dark&perline=7" alt="Technologies">
 
-- **Programming:** Python
-- **Networking:** TCP/IP, Network Fundamentals
-- **Operating Systems:** Linux, Windows
-- **Tools:** Git, GitHub, VS Code
+<br><br>
 
-## Certifications & Learning
+<table>
+  <tr>
+    <td align="center" width="25%"><b>Cybersecurity</b><br><sub>Offensive &amp; Defensive</sub></td>
+    <td align="center" width="25%"><b>Networking</b><br><sub>TCP/IP · Fundamentals</sub></td>
+    <td align="center" width="25%"><b>Python</b><br><sub>Development &amp; Automation</sub></td>
+    <td align="center" width="25%"><b>Linux</b><br><sub>System Administration</sub></td>
+  </tr>
+</table>
 
-- Network+ — Completed
-- Advanced Python — Completed
-- Algorithm — Completed
-- LPIC-1 — In Progress
+<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:050912,50:38bdf8,100:050912" width="100%" alt="">
 
-## Featured Project
+<h3>SECURITY PERSPECTIVE</h3>
 
-### Eight Queens Genetic Algorithm
+<table>
+  <tr>
+    <th align="center" width="50%">OFFENSIVE</th>
+    <th align="center" width="50%">DEFENSIVE</th>
+  </tr>
+  <tr>
+    <td align="center">Ethical Hacking</td>
+    <td align="center">System Hardening</td>
+  </tr>
+  <tr>
+    <td align="center">Vulnerability Assessment</td>
+    <td align="center">Technical Analysis</td>
+  </tr>
+  <tr>
+    <td align="center">Security Research</td>
+    <td align="center">Network Administration</td>
+  </tr>
+</table>
 
-A Python project that uses a Genetic Algorithm to solve the N-Queens problem, with configurable parameters, benchmarking, and automated tests.
+<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:050912,50:38bdf8,100:050912" width="100%" alt="">
 
-## Current Focus
+<h3>PROGRAMMING &amp; NETWORKING</h3>
 
-Continuously improving my technical skills through hands-on projects, practical labs, and structured learning.
+<table>
+  <tr>
+    <td align="center" width="50%"><b>Python</b><br><sub>Development &amp; Automation</sub></td>
+    <td align="center" width="50%"><b>Networking</b><br><sub>TCP/IP · Network Fundamentals</sub></td>
+  </tr>
+</table>
 
----
+<h3>OPERATING SYSTEMS &amp; TOOLS</h3>
 
-*Always learning. Always building.*
+<table>
+  <tr>
+    <td align="center" width="50%"><b>Linux · Windows</b><br><sub>System Administration</sub></td>
+    <td align="center" width="50%"><b>Git · GitHub · VS Code</b><br><sub>Version Control &amp; Tooling</sub></td>
+  </tr>
+</table>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:050912,50:38bdf8,100:050912" width="100%" alt="">
+
+<h3>FEATURED PROJECT</h3>
+
+<a href="https://github.com/manoochehri-iman/eight-queens-genetic-algorithm">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=manoochehri-iman&repo=eight-queens-genetic-algorithm&theme=transparent&bg_color=0a1224&title_color=38bdf8&text_color=9fb4d6&icon_color=2f81ff&border_color=1d3563&show_owner=false" alt="Eight Queens Genetic Algorithm">
+</a>
+
+<p>
+  <sub>A Python-based Genetic Algorithm implementation for solving the N-Queens problem.</sub>
+</p>
+
+<table>
+  <tr>
+    <td align="center">Configurable Parameters</td>
+    <td align="center">Multiple Unique Solutions</td>
+    <td align="center">Benchmarking</td>
+    <td align="center">Performance Analysis</td>
+  </tr>
+  <tr>
+    <td align="center">CSV Export</td>
+    <td align="center">Automated Testing</td>
+    <td align="center">GitHub Actions CI</td>
+    <td align="center">Python</td>
+  </tr>
+</table>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:050912,50:38bdf8,100:050912" width="100%" alt="">
+
+<h3>TECHNICAL INTERESTS</h3>
+
+<table>
+  <tr>
+    <td align="center" width="33%">Cybersecurity &amp; Security Research</td>
+    <td align="center" width="33%">Ethical Hacking &amp; Vulnerability Assessment</td>
+    <td align="center" width="33%">Offensive &amp; Defensive Security</td>
+  </tr>
+  <tr>
+    <td align="center">Networking &amp; Network Administration</td>
+    <td align="center">Linux &amp; System Administration</td>
+    <td align="center">Python Development &amp; Automation</td>
+  </tr>
+</table>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:050912,50:38bdf8,100:050912" width="100%" alt="">
+
+<h3>CONNECT</h3>
+
+<a href="https://github.com/manoochehri-iman"><b>GitHub</b></a>
+&nbsp;·&nbsp;
+<a href="https://github.com/manoochehri-iman?tab=repositories"><b>Repositories</b></a>
+&nbsp;·&nbsp;
+<a href="https://github.com/manoochehri-iman/eight-queens-genetic-algorithm"><b>Eight Queens GA</b></a>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:050912,50:0b1f4d,100:2563eb&section=footer" width="100%" alt="">
+
+</div>
