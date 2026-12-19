@@ -26,53 +26,28 @@
 
 <table>
   <tr>
-    <td align="center" width="25%"><b>Cybersecurity</b><br><sub>Offensive &amp; Defensive</sub></td>
-    <td align="center" width="25%"><b>Networking</b><br><sub>TCP/IP · Fundamentals</sub></td>
-    <td align="center" width="25%"><b>Python</b><br><sub>Development &amp; Automation</sub></td>
-    <td align="center" width="25%"><b>Linux</b><br><sub>System Administration</sub></td>
-  </tr>
-</table>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:050912,50:38bdf8,100:050912" width="100%" alt="">
-
-<h3>SECURITY PERSPECTIVE</h3>
-
-<table>
-  <tr>
-    <th align="center" width="50%">OFFENSIVE</th>
-    <th align="center" width="50%">DEFENSIVE</th>
+    <th align="center" width="30%">Area</th>
+    <th align="center" width="70%">Focus</th>
   </tr>
   <tr>
-    <td align="center">Ethical Hacking</td>
-    <td align="center">System Hardening</td>
+    <td align="center"><b>Cybersecurity</b></td>
+    <td align="center">Ethical hacking, vulnerability assessment, system hardening</td>
   </tr>
   <tr>
-    <td align="center">Vulnerability Assessment</td>
-    <td align="center">Technical Analysis</td>
+    <td align="center"><b>Networking</b></td>
+    <td align="center">TCP/IP, network administration</td>
   </tr>
   <tr>
-    <td align="center">Security Research</td>
-    <td align="center">Network Administration</td>
+    <td align="center"><b>Python</b></td>
+    <td align="center">Development and automation</td>
   </tr>
-</table>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:050912,50:38bdf8,100:050912" width="100%" alt="">
-
-<h3>PROGRAMMING &amp; NETWORKING</h3>
-
-<table>
   <tr>
-    <td align="center" width="50%"><b>Python</b><br><sub>Development &amp; Automation</sub></td>
-    <td align="center" width="50%"><b>Networking</b><br><sub>TCP/IP · Network Fundamentals</sub></td>
+    <td align="center"><b>Linux &amp; Windows</b></td>
+    <td align="center">System administration</td>
   </tr>
-</table>
-
-<h3>OPERATING SYSTEMS &amp; TOOLS</h3>
-
-<table>
   <tr>
-    <td align="center" width="50%"><b>Linux · Windows</b><br><sub>System Administration</sub></td>
-    <td align="center" width="50%"><b>Git · GitHub · VS Code</b><br><sub>Version Control &amp; Tooling</sub></td>
+    <td align="center"><b>Tools</b></td>
+    <td align="center">Git, GitHub, GitHub Actions, VS Code</td>
   </tr>
 </table>
 
@@ -100,23 +75,6 @@
     <td align="center">Automated Testing</td>
     <td align="center">GitHub Actions CI</td>
     <td align="center">Python</td>
-  </tr>
-</table>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:050912,50:38bdf8,100:050912" width="100%" alt="">
-
-<h3>TECHNICAL INTERESTS</h3>
-
-<table>
-  <tr>
-    <td align="center" width="33%">Cybersecurity &amp; Security Research</td>
-    <td align="center" width="33%">Ethical Hacking &amp; Vulnerability Assessment</td>
-    <td align="center" width="33%">Offensive &amp; Defensive Security</td>
-  </tr>
-  <tr>
-    <td align="center">Networking &amp; Network Administration</td>
-    <td align="center">Linux &amp; System Administration</td>
-    <td align="center">Python Development &amp; Automation</td>
   </tr>
 </table>
 
