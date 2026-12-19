@@ -6,7 +6,7 @@
 
 <h1>IMAN MANOOCHEHRI</h1>
 
-<img src="https://readme-typing-svg.demolab.com?font=Segoe+UI&weight=500&size=20&duration=3500&pause=1200&color=38BDF8&center=true&vCenter=true&width=760&lines=Cybersecurity+%7C+Networking+%7C+Python+%7C+Linux;Offensive+%26+Defensive+Security;Vulnerability+Assessment+%7C+System+Hardening" alt="Technical identity">
+<img src="https://readme-typing-svg.demolab.com?font=Segoe+UI&weight=500&size=20&duration=3500&pause=1200&color=38BDF8&center=true&vCenter=true&width=760&lines=Cybersecurity+%7C+Networking+%7C+Python+%7C+Linux;Offensive+%26+Defensive+Security;Vulnerability+Assessment+%7C+System+Hardening" alt="Cybersecurity | Networking | Python | Linux">
 
 <p>
   <sub>
@@ -15,11 +15,11 @@
   </sub>
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:050912,50:38bdf8,100:050912" width="100%" alt="">
+<hr>
 
 <h3>TECHNICAL SKILLS</h3>
 
-<img src="https://skillicons.dev/icons?i=python,linux,windows,git,github,vscode,githubactions&theme=dark&perline=7" alt="Technologies">
+<img src="https://skillicons.dev/icons?i=python,linux,windows,git,github,vscode,githubactions&theme=dark&perline=7" alt="Python, Linux, Windows, Git, GitHub, VS Code, GitHub Actions">
 
 <br><br>
 
@@ -50,13 +50,11 @@
   </tr>
 </table>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:050912,50:38bdf8,100:050912" width="100%" alt="">
+<hr>
 
 <h3>FEATURED PROJECT</h3>
 
-<a href="https://github.com/manoochehri-iman/eight-queens-genetic-algorithm">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=manoochehri-iman&repo=eight-queens-genetic-algorithm&theme=transparent&bg_color=0a1224&title_color=38bdf8&text_color=9fb4d6&icon_color=2f81ff&border_color=1d3563&show_owner=false" alt="Eight Queens Genetic Algorithm">
-</a>
+<h4><a href="https://github.com/manoochehri-iman/eight-queens-genetic-algorithm">eight-queens-genetic-algorithm</a></h4>
 
 <p>
   <sub>A Python-based Genetic Algorithm implementation for solving the N-Queens problem.</sub>
@@ -77,7 +75,7 @@
   </tr>
 </table>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:050912,50:38bdf8,100:050912" width="100%" alt="">
+<hr>
 
 <h3>CONNECT</h3>
 
