@@ -1,16 +1,44 @@
-## Hi there 👋
+# Hi, I'm Iman 👋
 
-<!--
-**manoochehri-iman/manoochehri-iman** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Cybersecurity | Networking | Python | Linux
 
-Here are some ideas to get you started:
+I'm a technology enthusiast focused on building practical skills in software development, networking, and cybersecurity.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+My interests include security research, ethical hacking, vulnerability assessment, offensive and defensive security, and system hardening.
+
+## Technical Interests
+
+- Cybersecurity & Security Research
+- Ethical Hacking & Vulnerability Assessment
+- Offensive & Defensive Security
+- Networking & Network Administration
+- Linux & System Administration
+- Python Development & Automation
+
+## Technologies & Tools
+
+- **Programming:** Python
+- **Networking:** TCP/IP, Network Fundamentals
+- **Operating Systems:** Linux, Windows
+- **Tools:** Git, GitHub, VS Code
+
+## Certifications & Learning
+
+- Network+ — Completed
+- Advanced Python — Completed
+- Algorithm — Completed
+- LPIC-1 — In Progress
+
+## Featured Project
+
+### Eight Queens Genetic Algorithm
+
+A Python project that uses a Genetic Algorithm to solve the N-Queens problem, with configurable parameters, benchmarking, and automated tests.
+
+## Current Focus
+
+Continuously improving my technical skills through hands-on projects, practical labs, and structured learning.
+
+---
+
+*Always learning. Always building.*
